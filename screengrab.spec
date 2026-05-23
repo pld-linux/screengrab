@@ -6,12 +6,12 @@
 Summary:	Crossplatform tool for fast making screenshots
 Summary(pl.UTF-8):	Wieloplatformowe narzędzie do szybkiego tworzenia zrzutów ekranu
 Name:		screengrab
-Version:	3.1.0
+Version:	3.2.0
 Release:	1
 License:	GPL-2.0-only
 URL:		https://lxqt-project.org/
 Source0:	https://github.com/lxqt/screengrab/archive/%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	d98a2ec6fdc54b997e305e7e3bb9cb61
+# Source0-md5:	056f634bf473d03a7975ef898822fd87
 BuildRequires:	Qt6DBus-devel >= %{qtver}
 BuildRequires:	Qt6Gui-devel >= %{qtver}
 BuildRequires:	Qt6Network-devel >= %{qtver}
@@ -26,9 +26,9 @@ BuildRequires:	freetype-devel
 BuildRequires:	kf6-kwindowsystem-devel >= 6.0.0
 BuildRequires:	kp6-layer-shell-qt-devel >= 6.0.0
 BuildRequires:	libglvnd-libGL-devel
-BuildRequires:	libqtxdg-devel >= 4.3.0
+BuildRequires:	libqtxdg-devel >= 4.4.0
 BuildRequires:	libxcb-devel
-BuildRequires:	lxqt-build-tools >= 2.3.0
+BuildRequires:	lxqt-build-tools >= 2.4.0
 BuildRequires:	perl-base
 BuildRequires:	qt6-linguist >= %{qtver}
 BuildRequires:	wayland-devel
